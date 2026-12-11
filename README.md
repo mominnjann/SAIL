@@ -13,8 +13,6 @@
 - Descartes
 - Eliza (Computer Voice Contribution)
 - Jeff Dean
-- Andrew Ng
-- 
 
 ### Completed
 
