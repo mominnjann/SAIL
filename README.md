@@ -11,7 +11,7 @@
 
 - George Boole
 - Descartes
-- Eliza (Computer Voice Contribution)
+- Joseph Weizenbaum(Computer Chatbot Contribution)
 - Jeff Dean
 
 ### Completed
