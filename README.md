@@ -11,9 +11,9 @@
 
 - George Boole
 - Descartes
-- Joseph Weizenbaum(Computer Chatbot Contribution)
 - Jeff Dean
 
 ### Completed
 
 - [Andrew Ng](./Data/AndrewNg.md)
+- [Joseph Weizenbaum](./Data/JosephWeizenbaum.md)
