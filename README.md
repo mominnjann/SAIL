@@ -12,6 +12,7 @@
 - George Boole
 - Descartes
 - Jeff Dean
+- Yann Lecun
 
 ### Completed
 
